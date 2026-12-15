@@ -1,0 +1,28 @@
+# View-Only License
+
+Copyright (c) 2026 Daniel Swiss. All rights reserved.
+
+This code is public so that you can read it. It is not open source, and it is
+not free to use.
+
+## What you may do without asking
+
+- View and read the code.
+- View and fork the repository on GitHub, as GitHub's Terms of Service allow.
+- Make changes in a fork only to propose them back to this repository in a pull request.
+
+## What needs written permission from Daniel Swiss
+
+Everything else, including running, using, copying, changing, distributing,
+hosting, selling or building on the code, whether or not you make money from it.
+
+To ask for permission, open an issue on this repository.
+
+## Other people's code
+
+Third-party packages used by this project stay under their own licenses.
+
+## No warranty
+
+The code is provided "as is", without warranty of any kind. As far as the law
+allows, Daniel Swiss is not liable for any damages arising from it.
