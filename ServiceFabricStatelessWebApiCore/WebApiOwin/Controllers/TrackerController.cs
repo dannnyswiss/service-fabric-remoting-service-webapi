@@ -29,7 +29,7 @@ namespace WebApiOwin.Controllers
 
         [HttpGet]
         [Route("cat/{cat}/nevergoesaway")]
-        public async Task<object> CatReturn(object cat)
+        public async Task<string> CatReturn(string cat)
         {
             return await Task.FromResult(cat);
         }
